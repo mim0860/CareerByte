@@ -1,0 +1,423 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #F4F2FA;
+    color: #1E193B;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 20px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* CENTERED SOFT SPLIT CARD (আগের মতো পরিচ্ছন্ন কার্ড লেআউট) */
+.auth-card {
+    width: 100%;
+    max-width: 960px;
+    background: #FFFFFF;
+    border-radius: 26px;
+    border: 1px solid #E6E1F5;
+    box-shadow: 0 18px 48px rgba(109, 40, 217, 0.08);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: hidden;
+    animation: cardEntrance 0.45s ease;
+}
+
+@keyframes cardEntrance {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* LEFT PANEL - SOFT VIOLET LAVENDER ANIMATED STEPS */
+.auth-left-steps {
+    background: linear-gradient(150deg, #8B5CF6 0%, #7C3AED 65%, #6D28D9 100%);
+    color: #FFFFFF;
+    padding: 46px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.auth-left-steps::before {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.16), transparent 70%);
+    top: -60px;
+    left: -60px;
+    pointer-events: none;
+}
+
+.steps-container {
+    width: 100%;
+    position: relative;
+    z-index: 2;
+}
+
+.right-heading {
+    font-size: 18px;
+    font-weight: 700;
+    color: #F5F3FF;
+    margin-bottom: 26px;
+    letter-spacing: 0.2px;
+}
+
+.steps-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.step-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 13px 15px;
+    border-radius: 15px;
+    cursor: pointer;
+    opacity: 0.65;
+    transform: translateX(0);
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.step-item.active {
+    opacity: 1;
+    background: rgba(255, 255, 255, 0.16);
+    transform: translateX(7px);
+    box-shadow: 0 8px 20px rgba(76, 29, 149, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.step-num {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.22);
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: all 0.35s ease;
+}
+
+.step-item.active .step-num {
+    background: #FBBF24;
+    color: #3D2800;
+    transform: scale(1.1);
+    box-shadow: 0 0 14px rgba(251, 191, 36, 0.5);
+}
+
+.step-text h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 3px;
+}
+
+.step-text p {
+    font-size: 13px;
+    color: #F3E8FF;
+    line-height: 1.45;
+}
+
+/* Step Progress Dots at Bottom */
+.step-dots {
+    display: flex;
+    gap: 7px;
+    margin-top: 28px;
+    padding-left: 15px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.35);
+    transition: all 0.3s ease;
+}
+
+.dot.active {
+    width: 24px;
+    border-radius: 6px;
+    background: #FBBF24;
+}
+
+
+/* RIGHT PANEL - SOFT WHITE FORM AREA */
+.auth-right-form {
+    padding: 42px 44px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #FFFFFF;
+}
+
+.form-inner {
+    width: 100%;
+}
+
+.brand-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.brand-row h1 {
+    font-size: 24px;
+    font-weight: 800;
+    color: #1E193B;
+    letter-spacing: -0.3px;
+}
+
+.brand-byte {
+    color: #7C3AED;
+}
+
+.auth-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1E193B;
+    margin-bottom: 4px;
+}
+
+.auth-subtitle {
+    font-size: 13.5px;
+    color: #6E688A;
+    margin-bottom: 20px;
+}
+
+/* LOGIN / REGISTER MODE SWITCHER */
+.mode-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #F4F2FA;
+    padding: 5px;
+    border-radius: 12px;
+    border: 1px solid #E6E1F5;
+    margin-bottom: 16px;
+    gap: 6px;
+}
+
+.mode-tab {
+    text-align: center;
+    padding: 9px 12px;
+    border-radius: 9px;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #6E688A;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    transition: 0.25s ease;
+}
+
+.mode-tab.active {
+    background: #FFFFFF;
+    color: #1E193B;
+    box-shadow: 0 3px 10px rgba(109, 40, 217, 0.08);
+}
+
+/* STUDENT / ADMIN ROLE PILL */
+.role-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #FAF9FE;
+    border: 1px solid #EDE9FE;
+    padding: 6px 10px;
+    border-radius: 11px;
+    margin-bottom: 15px;
+}
+
+.role-label {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #6E688A;
+    padding-left: 4px;
+}
+
+.role-pills {
+    display: flex;
+    gap: 6px;
+}
+
+.role-pill {
+    border: none;
+    background: transparent;
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #6E688A;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.role-pill.active {
+    background: #7C3AED;
+    color: #FFFFFF;
+}
+
+.admin-hint {
+    background: #FEF3C7;
+    color: #92400E;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 9px;
+    margin-bottom: 14px;
+    text-align: center;
+}
+
+/* FORM INPUTS */
+.form-panel {
+    animation: fadeSlide 0.3s ease;
+}
+
+@keyframes fadeSlide {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.input-box {
+    width: 100%;
+    height: 46px;
+    border: 1.5px solid #E6E1F5;
+    border-radius: 11px;
+    padding: 0 14px;
+    font-size: 14px;
+    color: #1E193B;
+    background: #FAF9FE;
+    margin-bottom: 13px;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.input-box:focus {
+    border-color: #8B5CF6;
+    background: #FFFFFF;
+    box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.12);
+}
+
+.password-wrap {
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.password-wrap .input-box {
+    margin-bottom: 0;
+    padding-right: 64px;
+}
+
+.toggle-btn {
+    position: absolute;
+    right: 11px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #EDE9FE;
+    color: #7C3AED;
+    border: none;
+    padding: 4px 10px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.forgot-row {
+    text-align: right;
+    margin-bottom: 16px;
+}
+
+.forgot-row a {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #7C3AED;
+}
+
+.forgot-row a:hover {
+    text-decoration: underline;
+}
+
+.submit-btn {
+    width: 100%;
+    height: 47px;
+    border: none;
+    border-radius: 11px;
+    background: #7C3AED;
+    color: #FFFFFF;
+    font-size: 14.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s ease;
+    box-shadow: 0 6px 18px rgba(124, 58, 237, 0.22);
+}
+
+.submit-btn:hover {
+    background: #6D28D9;
+    transform: translateY(-1px);
+}
+
+.back-home {
+    display: inline-block;
+    margin-top: 16px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #8E88B0;
+    transition: 0.2s ease;
+}
+
+.back-home:hover {
+    color: #7C3AED;
+}
+
+.message {
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 14px;
+    text-align: center;
+}
+
+.message.success {
+    background: #DCFCE7;
+    color: #15803D;
+}
+
+.message.error {
+    background: #FEE2E2;
+    color: #B91C1C;
+}
+
+/* RESPONSIVE */
+@media (max-width: 860px) {
+    .auth-card {
+        grid-template-columns: 1fr;
+    }
+    .auth-left-steps {
+        padding: 34px 24px;
+    }
+    .auth-right-form {
+        padding: 34px 24px;
+    }
+}

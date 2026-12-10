@@ -1,0 +1,119 @@
+
+/* CAREERBYTE LOGIN PAGE */
+
+.form-section {
+    align-items: center;
+}
+
+.form-content {
+    max-width: 480px;
+}
+
+.password-wrap {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrap input {
+    padding-right: 75px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: #6844bd;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.forgot-password {
+    text-align: right;
+    margin-top: -8px;
+    margin-bottom: 20px;
+}
+
+.forgot-password a {
+    color: #6844bd;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
+
+.form-section .register-btn {
+    margin-top: 5px;
+}
+
+@media (max-width: 1000px) {
+
+    .form-section {
+        min-height: 600px;
+    }
+
+}
+/* FIX: Welcome text position */
+
+.scene-text {
+    position: absolute;
+    left: 70%;
+    bottom: 20px;
+    width: 60%;
+    transform: translateX(-50%);
+    text-align: center;
+    z-index: 10;
+}
+/* FIX: Scene Text Position */
+
+.scene {
+    position: relative;
+    overflow: hidden;
+}
+
+.scene-text {
+    position: absolute !important;
+    left: 50% !important;
+    right: auto !important;
+    bottom: 25px !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    transform: translateX(-50%) !important;
+
+    text-align: center !important;
+    padding: 0 15px;
+    box-sizing: border-box;
+
+    z-index: 10;
+}
+/* Final Welcome Text Position */
+
+.scene {
+    position: relative;
+    overflow: hidden;
+}
+
+.scene-text {
+    position: absolute !important;
+    left: 72% !important;
+    right: auto !important;
+    bottom: 25px !important;
+
+    width: 56% !important;
+    max-width: 56% !important;
+
+    transform: translateX(-50%) !important;
+    text-align: center !important;
+
+    padding: 0 5px;
+    box-sizing: border-box;
+    z-index: 10;
+}
