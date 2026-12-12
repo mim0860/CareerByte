@@ -11,8 +11,8 @@ $isAdmin = isset($_SESSION["admin_logged_in"]) && $_SESSION["admin_logged_in"] =
 
 <head>
     
-<title>CareerByte | Smart Career & Skill Platform</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%231C1638'/><circle cx='28' cy='22' r='6' fill='%238B5CF6'/><path d='M16 32L28 48L40 32L28 38Z' fill='%237C3AED'/><path d='M44 12L46.5 18.5L53 21L46.5 23.5L44 30L41.5 23.5L35 21L41.5 18.5Z' fill='%23FBBF24'/></svg>">
+<title>CareerByte | Student Dashboard</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='16' cy='14' r='4.5' fill='%238B5CF6'/%3E%3Cpath d='M7 16C9.5 22 14 23.5 16 23.5C18 23.5 22.5 22 25 16C23.5 23.5 19.5 27.5 16 34C15.5 28.5 12 25 7 16Z' fill='%236D28D9'/%3E%3Cpath d='M29 4L30.6 8.4L35 10L30.6 11.6L29 16L27.4 11.6L23 10L27.4 8.4L29 4Z' fill='%23FBBF24'/%3E%3C/svg%3E">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CareerByte | Discover, Practice & Succeed</title>
